@@ -28,3 +28,5 @@ The plugin holds no keys or secrets, and it stores nothing on your computer. You
 ## License
 
 MIT. See `LICENSE`. The license covers the files in this repository. It does not cover the Vojomo service, which is governed by the Terms of Service.
+
+The Vojomo and Vo names and logos, including `logo.png`, are trademarks of Vojomo Technologies, Inc. They are not licensed under the MIT license. You may not use them without Vojomo's written permission, except to refer to Vojomo's products.
