@@ -1,0 +1,15 @@
+{
+  "name": "vo",
+  "displayName": "Vo",
+  "version": "1.0.0",
+  "description": "Build your company's roadmap with Vo, your strategic thought partner, and track progress against it, on your own or aligned with your team.",
+  "author": { "name": "Vojomo Technologies, Inc.", "url": "https://docs.vojomo.com/claude" },
+  "homepage": "https://docs.vojomo.com/claude",
+  "repository": "https://github.com/Vojomo/vo-plugin",
+  "license": "MIT",
+  "icon": "./logo.png",
+  "keywords": ["roadmap", "strategy", "vision", "mission", "outcomes", "alignment", "progress"],
+  "documentationUrl": "https://docs.vojomo.com/claude",
+  "privacyPolicyUrl": "https://docs.vojomo.com/privacy",
+  "termsOfServiceUrl": "https://docs.vojomo.com/terms"
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "vojomo": { "type": "http", "url": "https://server.vojomo.com/mcp" }
+  }
+}
