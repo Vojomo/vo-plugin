@@ -4,8 +4,8 @@ Vo is Vojomo's strategic thought partner. This plugin lets you work with Vo insi
 
 ## What is in the plugin
 
-- **The Vojomo connector** (`.mcp.json`). It reaches Vojomo at `https://server.vojomo.com/mcp`. You sign in with your Vojomo account the first time you use it.
-- **The Vo skill** (`skills/vo/SKILL.md`). It tells Claude when to bring Vo in, and to let Vo do the roadmap thinking instead of writing it itself. How Vo works and sounds comes from the connector, not from this skill.
+- **The Vojomo connector.** It reaches Vojomo at [server.vojomo.com](https://server.vojomo.com/mcp). You sign in with your Vojomo account the first time you use it.
+- **The Vo skill.** It tells Claude when to bring Vo in, and to let Vo do the roadmap thinking instead of writing it itself. How Vo works and sounds comes from the connector, not from this skill.
 
 ## What you can do
 
@@ -28,17 +28,17 @@ The tools can't make payments. The research tool searches the web when you ask i
 
 ## What you need
 
-A Vojomo account. Help for using Vo in Claude: https://docs.vojomo.com/claude
+A Vojomo account. See [help for using Vo in Claude](https://docs.vojomo.com/claude).
 
 ## Privacy and terms
 
-- Privacy Policy: https://docs.vojomo.com/privacy
-- Terms of Service: https://docs.vojomo.com/terms
+- [Privacy Policy](https://docs.vojomo.com/privacy)
+- [Terms of Service](https://docs.vojomo.com/terms)
 
-The plugin holds no keys or secrets, and it stores nothing on your computer. Your roadmap lives in your Vojomo account.
+The plugin stores nothing on your computer. Your roadmap lives in your Vojomo account.
 
 ## License
 
-MIT. See `LICENSE`. The license covers the files in this repository. It does not cover the Vojomo service, which is governed by the Terms of Service.
+MIT. The license covers the files in this repository. It does not cover the Vojomo service, which is governed by the Terms of Service.
 
 The Vojomo and Vo names and logos, including the plugin icon, are trademarks of Vojomo Technologies, Inc. They are not licensed under the MIT license. You may not use them without Vojomo's written permission, except to refer to Vojomo's products.
