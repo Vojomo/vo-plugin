@@ -14,6 +14,18 @@ Vo is Vojomo's strategic thought partner. This plugin lets you work with Vo insi
 - Assess progress each week and each quarter against the outcomes you committed to.
 - Talk with Vo about a decision in your business or team.
 
+## What the tools can do in your name
+
+The plugin uses the Vojomo connector's tools. What you can do with them depends on your role on a roadmap. They can:
+
+- **Send.** Email an invitation to a roadmap, email teammates a reminder to add their work, post comments that notify the people on it, and suggest edits.
+- **Publish.** Publish a version of a roadmap, and turn a public read-only link on or off. Anyone with the link can read the published version without an account.
+- **Delete.** Delete a roadmap (an owner can restore it for one year), permanently delete a team report, and remove context documents.
+- **Change access.** Add or remove people, change their roles and the roadmap's sharing settings, accept an invitation, and leave a roadmap.
+- **Change content.** Write, replace, commit and restore roadmap content and progress in your Vojomo account.
+
+The tools can't make payments. The research tool searches the web when you ask it to.
+
 ## What you need
 
 A Vojomo account. Help for using Vo in Claude: https://docs.vojomo.com/claude
