@@ -1,8 +1,8 @@
 {
   "name": "vojomo",
   "displayName": "Vojomo",
-  "version": "1.0.0",
-  "description": "Build your company's roadmap with Vo, your strategic thought partner, and track progress against it, on your own or aligned with your team.",
+  "version": "1.0.1",
+  "description": "Everything you need to work with Vo, your strategic thought partner, in Claude. Set your company's strategy, build the roadmap, align your leadership team, and track progress.",
   "author": { "name": "Vojomo Technologies, Inc.", "url": "https://docs.vojomo.com/claude" },
   "homepage": "https://docs.vojomo.com/claude",
   "repository": "https://github.com/Vojomo/vo-plugin",
